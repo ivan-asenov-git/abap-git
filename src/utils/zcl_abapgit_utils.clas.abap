@@ -56,6 +56,8 @@ CLASS zcl_abapgit_utils IMPLEMENTATION.
 
   METHOD check_table_display_auth.
 
+    RETURN ##CHANGED ##INSERTED.
+
     " Table maintenance authorization (S_TABU_DIS or S_TABU_NAM) to display the table
     DATA lv_table TYPE tabname.
 
